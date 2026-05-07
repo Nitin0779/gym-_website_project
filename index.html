@@ -1,0 +1,632 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title> NextGen Fitness</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav__header">
+          <div class="nav__logo">
+            <a href="#">
+              <img src="logo-white.png" alt="logo" class="logo-white" />
+              <img src="logo-dark.png" alt="logo" class="logo-dark" />
+            </a>
+          </div>
+          <div class="nav__menu__btn" id="menu-btn">
+            <i class="ri-menu-line"></i>
+          </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+          <li><button type="button" class="nav__link" data-target="home">Home</button></li>
+          <li><button type="button" class="nav__link" data-target="about">About</button></li>
+          <li><button type="button" class="nav__link" data-target="service">Services</button></li>
+          <li><button type="button" class="nav__link" data-target="class">Classes</button></li>
+          <li><button type="button" class="nav__link" data-target="contact">Blog</button></li>
+          <li><button type="button" class="nav__link" id="join-now-link">Join Now</button></li>
+        </ul>
+        <div class="nav__btns">
+          <button class="btn" id="nav-join-btn">Join Now</button>
+        </div>
+      </nav>
+      <div class="section__container header__container" id="home">
+        <div class="header__content">
+          <h1>DON'T STOP TILL YOUR SUCCESS!</h1>
+          <h2>GET FIT TO HAPPY</h2>
+          <p>
+            Unlock your full potential with our expert training and
+            state-of-the-art facilities. Every step you take brings you closer
+            to a healthier, happier you. Let's make fitness a lifestyle!
+          </p>
+          <div class="header__btn">
+            <button class="btn" id="explore-more-btn">Explore More</button>
+          </div>
+        </div>
+        <div class="header__image">
+          <img src="gym1.avif" alt="header" />
+        </div>
+      </div>
+    </header>
+
+    <div class="about" id="about">
+      <div class="section__container about__container">
+        <div class="about__image">
+          <img src="about.png" alt="about" />
+        </div>
+        <div class="about__content">
+          <h2 class="section__header">Ready To Make A Change?</h2>
+          <p>
+            Taking the first step towards a healthier, stronger you can be the
+            most challenging part of the journey, but it's also the most
+            rewarding. Whether you're a beginner or a seasoned athlete, our
+            personalized training programs are designed to help you reach your
+            goals faster and more efficiently.
+          </p>
+          <p>
+            With our motivating trainers, energizing classes, and
+            state-of-the-art equipment, you'll have everything you need to stay
+            committed and see real results.
+          </p>
+          <div class="about__features">
+            <article class="about__feature">
+              <h4>Personalized Coaching</h4>
+              <p>Goal-driven workout plans built around your schedule and fitness level.</p>
+            </article>
+            <article class="about__feature">
+              <h4>Nutrition Support</h4>
+              <p>Healthy meal guidance and tips to fuel your energy, recovery, and progress.</p>
+            </article>
+            <article class="about__feature">
+              <h4>Progress Tracking</h4>
+              <p>Regular reviews and milestone check-ins to keep your goals on target.</p>
+            </article>
+          </div>
+          <div class="about__btn">
+            <button class="btn" id="get-started-btn">Get Started</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="service" id="service">
+      <div class="section__container service__container">
+        <h2 class="section__header">Services We Provide</h2>
+        <div class="service__grid">
+          <div class="service__card">
+            <span>01</span>
+            <h4>Fitness Training</h4>
+            <p>
+              Our fitness training programs are tailored to help you build
+              strength, improve endurance, and achieve your personal fitness
+              goals.
+            </p>
+            <button class="service__btn">Learn More</button>
+          </div>
+          <div class="service__card">
+            <span>02</span>
+            <h4>Yoga</h4>
+            <p>
+              Perfect for all levels, our sessions focus on improving
+              flexibility, balance, and mental clarity while helping you manage
+              stress.
+            </p>
+            <button class="service__btn">Learn More</button>
+          </div>
+          <div class="service__card">
+            <span>03</span>
+            <h4>Gymnastics</h4>
+            <p>
+              Our gymnastics classes are designed to boost coordination,
+              flexibility, and core strength through a series of fun and
+              challenging exercises.
+            </p>
+            <button class="service__btn">Learn More</button>
+          </div>
+          <div class="service__card">
+            <span>04</span>
+            <h4>Karate</h4>
+            <p>
+              Suitable for all ages and skill levels, our martial arts program
+              emphasizes technique, respect, and personal growth while building
+              confidence.
+            </p>
+            <button class="service__btn">Learn More</button>
+          </div>
+          <div class="service__image">
+            <img src="gym2.avif" alt="service" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="popular" id="class">
+      <div class="section__container popular__container">
+        <h2 class="section__header">What Do You Want To Join Today?</h2>
+        <div class="popular__grid">
+          <div class="popular__card">
+            <div>
+              <h4>Cardio Strength</h4>
+              <p>Full-body workout with cardio</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+          <div class="popular__card">
+            <div>
+              <h4>Weight Training</h4>
+              <p>Build muscle strength</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+          <div class="popular__card">
+            <div>
+              <h4>Yoga for Flexibility</h4>
+              <p>Improve flexibility and relax</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+          <div class="popular__card">
+            <div>
+              <h4>HIIT</h4>
+              <p>Short bursts of intense exercise</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+          <div class="popular__card">
+            <div>
+              <h4>Personal Training</h4>
+              <p>Customized workout plans</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+          <div class="popular__card">
+            <div>
+              <h4>Group Fitness Classes</h4>
+              <p>Stay motivated and have fun</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+          <div class="popular__card">
+            <div>
+              <h4>Boxing Training</h4>
+              <p>Enhance agility and stamina</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+          <div class="popular__card">
+            <div>
+              <h4>Pilates Core Workout</h4>
+              <p>Strengthen your core</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+          <div class="popular__card">
+            <div>
+              <h4>Spin Class</h4>
+              <p>High-energy cycling sessions</p>
+            </div>
+            <span>
+              <i class="ri-arrow-right-fill"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="facility__container">
+      <div class="facility__image">
+        <img src="facility.jpg" alt="facility" />
+      </div>
+      <div class="facility__content">
+        <h2 class="section__header">It's About Who You Can Become</h2>
+        <p>
+          At our gym, we believe that fitness is more than just physical—it's
+          about transforming your mindset, pushing your limits, and realizing
+          your full potential. Every workout is a step toward becoming the
+          strongest, healthiest, and most confident version of yourself.
+        </p>
+        <p>
+          It's not about quick fixes or temporary results; it's about adopting a
+          lifestyle that fuels your passion for self-improvement. With the right
+          mindset and the right support, you can overcome obstacles, break
+          barriers, and achieve goals you never thought possible.
+        </p>
+        <p>
+          Who you become is entirely up to you, but we believe in your
+          potential. With the right training, dedication, and focus, you can
+          turn your goals into reality.
+        </p>
+      </div>
+    </section>
+
+    <section class="section__container mentor__container">
+      <h2 class="section__header">Having Your Own Coach And Mentor</h2>
+      <div class="mentor__grid">
+        <div class="mentor__card">
+          <img src="mentor-1.jpg" alt="mentor" />
+          <h4>Deepak</h4>
+          <p>Body Builder Coach</p>
+        </div>
+        <div class="mentor__card">
+          <img src="mentor-2.jpg" alt="mentor" />
+          <h4>mona</h4>
+          <p>Cardio Coach</p>
+        </div>
+        <div class="mentor__card">
+          <img src="mentor-3.jpg" alt="mentor" />
+          <h4>Aaditya</h4>
+          <p>Fitness Coach</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner" id="contact">
+      <div class="banner__content">
+        <h2>THE BEST TRAINERS OUT THERE</h2>
+        <p>ARE YOU A TRAINER? <a href="#">JOIN US</a></p>
+      </div>
+      <div class="banner__image">
+        <img src="banner.png" alt="banner" />
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="section__container testimonials__container">
+        <h2 class="section__header">What Our Members Say</h2>
+        <div class="testimonials__grid">
+          <div class="testimonial__card">
+            <div class="stars">
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial__text">"This gym changed my life! The trainers are amazing and the facilities are top-notch. I've never felt more motivated to work out!"</p>
+            <h4>Sarah Johnson</h4>
+            <p class="testimonial__role">Member since 2023</p>
+          </div>
+          <div class="testimonial__card">
+            <div class="stars">
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial__text">"The personalized training program designed for me helped me lose 50 pounds in just 6 months. Highly recommended!"</p>
+            <h4>Mike Chen</h4>
+            <p class="testimonial__role">Member since 2022</p>
+          </div>
+          <div class="testimonial__card">
+            <div class="stars">
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+              <i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial__text">"Best gym experience ever! The community here is welcoming, and I've made great friends while achieving my fitness goals."</p>
+            <h4>Emma Rodriguez</h4>
+            <p class="testimonial__role">Member since 2024</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="section__container pricing__container">
+        <h2 class="section__header">Our Membership Plans</h2>
+        <div class="pricing__grid">
+          <div class="pricing__card">
+            <div class="pricing__header">
+              <h4>Starter</h4>
+              <span class="price">$29<span class="period">/month</span></span>
+            </div>
+            <ul class="pricing__features">
+              <li><i class="ri-check-line"></i> Full gym access</li>
+              <li><i class="ri-check-line"></i> Basic equipment training</li>
+              <li><i class="ri-check-line"></i> 2 group classes/week</li>
+              <li><i class="ri-close-line"></i> Personal trainer</li>
+              <li><i class="ri-close-line"></i> Nutrition guide</li>
+            </ul>
+            <button type="button" class="btn btn-outline choose-plan-btn">Choose Plan</button>
+          </div>
+          <div class="pricing__card popular">
+            <div class="pricing__badge">Most Popular</div>
+            <div class="pricing__header">
+              <h4>Premium</h4>
+              <span class="price">$79<span class="period">/month</span></span>
+            </div>
+            <ul class="pricing__features">
+              <li><i class="ri-check-line"></i> Full gym access</li>
+              <li><i class="ri-check-line"></i> Advanced equipment training</li>
+              <li><i class="ri-check-line"></i> Unlimited group classes</li>
+              <li><i class="ri-check-line"></i> 2 sessions with trainer</li>
+              <li><i class="ri-check-line"></i> Nutrition guide</li>
+            </ul>
+            <button type="button" class="btn choose-plan-btn">Choose Plan</button>
+          </div>
+          <div class="pricing__card">
+            <div class="pricing__header">
+              <h4>Elite</h4>
+              <span class="price">$149<span class="period">/month</span></span>
+            </div>
+            <ul class="pricing__features">
+              <li><i class="ri-check-line"></i> Full gym access 24/7</li>
+              <li><i class="ri-check-line"></i> Unlimited equipment training</li>
+              <li><i class="ri-check-line"></i> Unlimited group classes</li>
+              <li><i class="ri-check-line"></i> Unlimited trainer sessions</li>
+              <li><i class="ri-check-line"></i> Premium nutrition guide</li>
+            </ul>
+            <button type="button" class="btn btn-outline choose-plan-btn">Choose Plan</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="section__container benefits__container">
+        <h2 class="section__header">Why Choose NextGen Fitness?</h2>
+        <div class="benefits__grid">
+          <div class="benefit__card">
+            <div class="benefit__icon">
+              <i class="ri-calendar-check-line"></i>
+            </div>
+            <h4>Open 24/7</h4>
+            <p>Train whenever you want. Our gym is open 24 hours a day, 7 days a week for your convenience.</p>
+          </div>
+          <div class="benefit__card">
+            <div class="benefit__icon">
+              <i class="ri-shield-check-line"></i>
+            </div>
+            <h4>Safe & Hygienic</h4>
+            <p>We maintain the highest standards of cleanliness and safety for all our members.</p>
+          </div>
+          <div class="benefit__card">
+            <div class="benefit__icon">
+              <i class="ri-user-star-line"></i>
+            </div>
+            <h4>Expert Support</h4>
+            <p>Our certified trainers and nutritionists are here to guide you every step of the way.</p>
+          </div>
+          <div class="benefit__card">
+            <div class="benefit__icon">
+              <i class="ri-community-line"></i>
+            </div>
+            <h4>Community Focus</h4>
+            <p>Join a supportive community of like-minded individuals working towards their fitness goals.</p>
+          </div>
+          <div class="benefit__card">
+            <div class="benefit__icon">
+              <i class="ri-barcode-box-line"></i>
+            </div>
+            <h4>Mobile App</h4>
+            <p>Track your progress, book classes, and manage your membership from your smartphone.</p>
+          </div>
+          <div class="benefit__card">
+            <div class="benefit__icon">
+              <i class="ri-price-tag-3-line"></i>
+            </div>
+            <h4>Flexible Plans</h4>
+            <p>Choose from various membership options tailored to fit your budget and lifestyle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <a href="#" class="footer__logo">
+            <img src="logo-white.png" alt="logo" />
+          </a>
+          <ul class="footer__links">
+            <li>
+              <a href="#">
+                <span><i class="ri-phone-line"></i></span> +91 8824529937
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-map-pin-line"></i></span> JIET HOSTEL, Jodhpur
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-mail-line"></i></span> info@gbhardwaj.nitin@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#service">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Gym Hours</h4>
+          <ul class="footer__links">
+            <li>Monday 5am - 10pm</li>
+            <li>Tuesday 5am - 10pm</li>
+            <li>Wednesday 5am - 10pm</li>
+            <li>Thursday 5am - 10pm</li>
+            <li>Friday 5am - 10pm</li>
+            <li>Saturday 5am - 10pm</li>
+            <li>Sunday 5am - 1pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2025 Nitin Bhardwaj . All rights reserved.
+      </div>
+    </section>
+
+    <!-- Join Now Modal - Quick Membership Signup -->
+    <div id="join-modal" class="modal">
+      <div class="modal__content">
+        <span class="close">&times;</span>
+        <h2><i class="ri-login-box-line"></i> Join Our Gym</h2>
+        <p class="modal__subtitle">Start your fitness journey today!</p>
+        <form id="join-form" class="form">
+          <div class="form__group">
+            <label for="join-name">Full Name:</label>
+            <input type="text" id="join-name" name="name" required />
+          </div>
+          <div class="form__group">
+            <label for="join-email">Email:</label>
+            <input type="email" id="join-email" name="email" required />
+          </div>
+          <div class="form__group">
+            <label for="join-phone">Phone Number:</label>
+            <input type="tel" id="join-phone" name="phone" required />
+          </div>
+          <div class="form__group">
+            <label for="join-membership">Select Membership:</label>
+            <select id="join-membership" name="membership" required>
+              <option value="">Choose a plan</option>
+              <option value="starter">Starter - $29/month</option>
+              <option value="premium">Premium - $79/month</option>
+              <option value="elite">Elite - $149/month</option>
+            </select>
+          </div>
+          <button type="submit" class="btn" style="width: 100%;">Complete Membership</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Get Started Modal - Personal Consultation -->
+    <div id="get-started-modal" class="modal">
+      <div class="modal__content">
+        <span class="close">&times;</span>
+        <h2><i class="ri-lightbulb-line"></i> Get Started - Free Consultation</h2>
+        <p class="modal__subtitle">Let's create your personalized fitness plan!</p>
+        <form id="get-started-form" class="form">
+          <div class="form__group">
+            <label for="started-name">Full Name:</label>
+            <input type="text" id="started-name" name="name" required />
+          </div>
+          <div class="form__group">
+            <label for="started-email">Email:</label>
+            <input type="email" id="started-email" name="email" required />
+          </div>
+          <div class="form__group">
+            <label for="started-phone">Phone Number:</label>
+            <input type="tel" id="started-phone" name="phone" required />
+          </div>
+          <div class="form__group">
+            <label for="started-age">Age:</label>
+            <input type="number" id="started-age" name="age" min="16" max="100" required />
+          </div>
+          <div class="form__group">
+            <label for="started-goal">Fitness Goal:</label>
+            <select id="started-goal" name="goal" required>
+              <option value="">Select your primary goal</option>
+              <option value="weight-loss">Weight Loss</option>
+              <option value="muscle-gain">Muscle Gain</option>
+              <option value="endurance">Improve Endurance</option>
+              <option value="flexibility">Improve Flexibility</option>
+              <option value="general">General Fitness</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="started-experience">Experience Level:</label>
+            <select id="started-experience" name="experience" required>
+              <option value="">Select your level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="started-message">Tell us about your fitness journey:</label>
+            <textarea id="started-message" name="message" rows="4" placeholder="Any injuries, health concerns, or special requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn" style="width: 100%;">Book Free Consultation</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Explore More Modal -->
+    <div id="explore-modal" class="modal">
+      <div class="modal__content explore-content">
+        <span class="close">&times;</span>
+        <h2>Explore Our Amazing Features!</h2>
+        <div class="explore__grid">
+          <div class="explore__card">
+            <i class="ri-fit-line"></i>
+            <h4>State-of-the-Art Equipment</h4>
+            <p>Access to modern fitness equipment and facilities designed for optimal training.</p>
+          </div>
+          <div class="explore__card">
+            <i class="ri-user-line"></i>
+            <h4>Expert Trainers</h4>
+            <p>Get guidance from certified fitness professionals with years of experience.</p>
+          </div>
+          <div class="explore__card">
+            <i class="ri-group-line"></i>
+            <h4>Group Classes</h4>
+            <p>Join energetic group fitness classes and stay motivated with like-minded individuals.</p>
+          </div>
+          <div class="explore__card">
+            <i class="ri-heart-line"></i>
+            <h4>Personalized Programs</h4>
+            <p>Custom workout plans tailored to your specific fitness goals and abilities.</p>
+          </div>
+          <div class="explore__card">
+            <i class="ri-apple-line"></i>
+            <h4>Nutrition Guidance</h4>
+            <p>Receive expert nutritional advice to complement your fitness journey.</p>
+          </div>
+          <div class="explore__card">
+            <i class="ri-checkbox-circle-line"></i>
+            <h4>Progress Tracking</h4>
+            <p>Monitor your fitness progress with our advanced tracking and analytics tools.</p>
+          </div>
+          <div class="explore__card">
+            <i class="ri-timer-line"></i>
+            <h4>Flexible Schedule</h4>
+            <p>Open 24/7 with flexible hours to fit your busy lifestyle.</p>
+          </div>
+          <div class="explore__card">
+            <i class="ri-award-line"></i>
+            <h4>Achieve Your Goals</h4>
+            <p>Join thousands of members who have transformed their lives and achieved their dreams.</p>
+          </div>
+        </div>
+        <button class="btn" id="get-started-modal-btn" style="width: 100%; margin-top: 1rem;">Get Started Now</button>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
